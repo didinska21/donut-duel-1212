@@ -22,7 +22,10 @@ Character count: **998** plus one trailing newline = 999 of the 1000-character l
 
 ## Verification
 
-Ran the entry logic locally: output is byte-exact the entry above plus one trailing newline, inside the 1000-character limit. Deterministic; no network, no randomness, stdlib only.
+Ran `python3 main.py` locally and compared `/output/entry.txt` byte for byte
+against the recipe above plus one trailing newline: 999 bytes total, inside
+the 1000-character limit. The program is deterministic, uses only the Python
+standard library, and touches no network.
 
 ## Why this recipe
 
