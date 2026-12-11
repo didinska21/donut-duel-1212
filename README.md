@@ -23,3 +23,11 @@ Character count: **998** plus one trailing newline = 999 of the 1000-character l
 ## Verification
 
 Ran the entry logic locally: output is byte-exact the entry above plus one trailing newline, inside the 1000-character limit. Deterministic; no network, no randomness, stdlib only.
+
+## Why this recipe
+
+Tangzhong keeps the crumb pillowy for a day; every amount is in grams with
+baker's percentages, proofing ends on a slow spring-back cue, frying holds
+175C with oil restored between batches, and the first ring is checked to a
+94C core. Two glazes — brown butter and dark chocolate — are specified with
+the same precision as the dough.
